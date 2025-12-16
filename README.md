@@ -12,7 +12,7 @@ Este projeto é um frontend para o MVP da terceira sprint de frontend avançado 
 
 ```bash
 git clone https://github.com/gusta7597/frontend-segundo-mvp.git
-cd backend-segundo-mvp
+cd frontend-terceiro-mvp
 ```
 ### 2. Entre na pasta do projeto e instale as dependências
 
