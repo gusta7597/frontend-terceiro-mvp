@@ -1,0 +1,21 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+.hero {
+  background: url("https://www.transparenttextures.com/patterns/painted.png"),
+    #f8f5f2;
+  min-height: 70vh;
+  padding: 4rem 1rem;
+}
+
+.hero h1,
+.hero h2 {
+  font-family: "Poppins", sans-serif;
+}
+
+.footer {
+  background: #111;
+  color: #eee;
+  font-size: 0.9rem;
+}
