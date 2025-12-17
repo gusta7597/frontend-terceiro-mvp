@@ -6,7 +6,7 @@ Este projeto é um frontend para o MVP da terceira sprint de frontend avançado 
 
 - Node 20.18 ou maior
 
-## ⚙️ Passo a passo para rodar o projeto (sem docker, instruções com docker após)
+## ⚙️ Passo a passo para rodar o projeto
 
 ### 1. Clone o repositório (caso ainda não tenha feito isso)
 
