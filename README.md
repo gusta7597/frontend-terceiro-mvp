@@ -11,7 +11,7 @@ Este projeto é um frontend para o MVP da terceira sprint de frontend avançado 
 ### 1. Clone o repositório (caso ainda não tenha feito isso)
 
 ```bash
-git clone https://github.com/gusta7597/frontend-segundo-mvp.git
+git clone https://github.com/gusta7597/frontend-terceiro-mvp.git
 cd frontend-terceiro-mvp
 ```
 ### 2. Entre na pasta do projeto e instale as dependências
